@@ -28,13 +28,13 @@ This installs **Herdall.app** (macOS menu bar app) and links the `herdall` CLI i
 Every DMG is signed with an Apple Developer ID certificate, notarized by Apple, and published alongside its SHA-256 checksum:
 
 ```bash
-shasum -a 256 -c Herdall-0.1.0.dmg.sha256
-spctl --assess --type open --context context:primary-signature --verbose Herdall-0.1.0.dmg
+shasum -a 256 -c Herdall-<version>.dmg.sha256
+spctl --assess --type open --context context:primary-signature --verbose Herdall-<version>.dmg
 ```
 
 ## Privacy & Security
 
-- **Zero-knowledge E2EE relay:** Payloads are end-to-end encrypted (`XChaCha20-Poly1305`) between your Mac and paired devices.
+- **Zero-knowledge E2EE relay:** Payloads are end-to-end encrypted (`AES-256-GCM`) between your Mac and paired devices.
 - **No accounts, no analytics, no telemetry.**
 - Read the full policy at [herdall.dev/privacy](https://herdall.dev/privacy).
 
