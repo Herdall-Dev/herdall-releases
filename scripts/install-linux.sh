@@ -4,7 +4,7 @@
 # installs to ~/.herdall/bin/herdall (0700), and prints next steps.
 set -eu
 
-REPO="${HERDALL_RELEASE_REPO:-edipert/herdall-releases}"
+REPO="${HERDALL_RELEASE_REPO:-Herdall-Dev/herdall-releases}"
 VERSION="${HERDALL_VERSION:-latest}"
 INSTALL_DIR="${HOME}/.herdall/bin"
 
