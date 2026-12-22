@@ -7,14 +7,14 @@ Official public binary releases, checksums, and issue tracker for **[Herdall](ht
 ### Option 1: Homebrew Cask (Recommended)
 
 ```bash
-brew install --cask edipert/tap/herdall
+brew install --cask herdall-dev/tap/herdall
 ```
 
 This installs **Herdall.app** (macOS menu bar app) and links the `herdall` CLI into your `PATH`.
 
 ### Option 2: Direct Download (Notarized DMG)
 
-1. Download the latest `Herdall-<version>.dmg` from [GitHub Releases](https://github.com/edipert/herdall-releases/releases/latest).
+1. Download the latest `Herdall-<version>.dmg` from [GitHub Releases](https://github.com/Herdall-Dev/herdall-releases/releases/latest).
 2. Open the DMG and drag **Herdall.app** into **Applications**.
 3. Launch **Herdall** from Applications and follow the 3-step setup wizard to install hooks and pair your phone.
 
@@ -41,4 +41,4 @@ spctl --assess --type open --context context:primary-signature --verbose Herdall
 ## Support & Feedback
 
 - Documentation & FAQ: [herdall.dev/support](https://herdall.dev/support)
-- Bug reports & feature requests: [Open an Issue](https://github.com/edipert/herdall-releases/issues) (include your macOS/mobile version and the output of `herdall doctor`).
+- Bug reports & feature requests: [Open an Issue](https://github.com/Herdall-Dev/herdall-releases/issues) (include your macOS/mobile version and the output of `herdall doctor`).
